@@ -58,6 +58,10 @@ readonly TRAP_THRESHOLD=4
 readonly TOOL_TIMEOUT=120
 # shellcheck disable=SC2034
 readonly CLEAN_EXIT_FLAG_FILE=""
+# WAF evasion: per-host rate limiting
+readonly HOST_RATE_LIMIT_WINDOW=60      # requests per minute per host
+readonly HOST_RATE_COOLDOWN=2           # seconds between requests to same host
+readonly HOST_429_THRESHOLD=3           # after this many 429s, reduce rate by 50%
 
 # ─── ANSI Colors (True Color) ────────────────────────────────────────────────
 readonly CLR_RESET='\033[0m'

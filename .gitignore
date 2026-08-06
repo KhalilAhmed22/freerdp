@@ -1,0 +1,11 @@
+```
+# Shell script backups/swap files
+*.sh.swp
+*.sh.swo
+
+# Temporary files
+*.tmp
+
+# Logs
+*.log
+```
